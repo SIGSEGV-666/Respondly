@@ -1,0 +1,6 @@
+rollup
+picomatch
+esbuild
+fdir
+tinyglobby
+react-refresh
